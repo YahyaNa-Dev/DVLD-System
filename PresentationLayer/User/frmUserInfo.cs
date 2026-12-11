@@ -1,0 +1,46 @@
+﻿using BusinessLayer;
+using DVLD_Business;
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace PresentationLayer.User
+{
+    public partial class frmUserInfo : Form
+    {
+        public frmUserInfo()
+        {
+            InitializeComponent();
+        }
+
+        private clsUser _User = new clsUser();
+        private int _UserID   = -1;
+        public frmUserInfo(int UserID)
+        {
+            InitializeComponent();
+            _UserID = UserID;
+        }
+
+        public void LoadUserInfo()
+        {
+            ctrlUserCard1.LoadUserInfo(_UserID);
+        }
+
+        private void frmUserInfo_Load(object sender, EventArgs e)
+        {
+            LoadUserInfo();
+        }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+    }
+
+}

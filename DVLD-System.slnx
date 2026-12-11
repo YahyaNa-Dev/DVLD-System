@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BusinessLayer/BusinessLayer.csproj" Id="92a4cff7-11fc-4334-8566-fe1ac9ec0c43" />
+  <Project Path="DataAccess/DataAccess.csproj" Id="2cb3d1f5-dd02-440b-9ea1-055760eaacb3" />
+  <Project Path="PresentationLayer/PresentationLayer.csproj" Id="e0a97c12-0e79-44ad-9935-f8fa08760b13" />
+</Solution>
